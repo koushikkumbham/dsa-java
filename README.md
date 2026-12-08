@@ -33,6 +33,7 @@
 | [0045-jump-game-ii](https://github.com/koushikkumbham/dsa-java/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/koushikkumbham/dsa-java/tree/main/0055-jump-game/) | Medium |
 | [0198-house-robber](https://github.com/koushikkumbham/dsa-java/tree/main/0198-house-robber/) | Medium |
+| [2256-minimum-average-difference](https://github.com/koushikkumbham/dsa-java/tree/main/2256-minimum-average-difference/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -61,4 +62,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1143-longest-common-subsequence](https://github.com/koushikkumbham/dsa-java/tree/main/1143-longest-common-subsequence/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/koushikkumbham/dsa-java/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
